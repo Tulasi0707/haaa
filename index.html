@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Daily Mood & Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="title">💖 Daily Mood & Task Tracker 💜</h2>
+
+<!-- Task Counter -->
+<h3 id="taskCounter" class="subtitle">You have 0 tasks today ✨</h3>
+
+<!-- Search + Filter Section -->
+<div class="filter-box">
+  <input type="text" id="search" placeholder="Search tasks 🔍" onkeyup="applyFilters()">
+  
+  <select id="filterMood" onchange="applyFilters()">
+    <option value="">All Moods</option>
+    <option value="Happy">😊 Happy</option>
+    <option value="Neutral">😐 Neutral</option>
+    <option value="Sad">😔 Sad</option>
+  </select>
+</div>
+
+<!-- Add Task Card -->
+<div class="card">
+  <input id="task" type="text" placeholder="Enter your cute task ✨">
+
+  <select id="category">
+    <option>Study</option>
+    <option>Work</option>
+    <option>Self-care</option>
+    <option>Fun</option>
+  </select>
+
+  <select id="mood">
+    <option>Happy</option>
+    <option>Neutral</option>
+    <option>Sad</option>
+  </select>
+
+  <button onclick="addTask()">Save 💾</button>
+</div>
+
+<!-- Task List -->
+<h3 class="subtitle">Your Cute Tasks 💗</h3>
+<ul id="taskList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
